@@ -4,7 +4,7 @@ const createCourse = async (data) => {
   try {
     return await Course.create(data);
   } catch (error) {
-    throw new Error(`Error in createCourse: ${error.message}`); // fixed Error.message -> error.message
+    throw new Error(`Error in createCourse: ${error.message}`); 
   }
 };
 
