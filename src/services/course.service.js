@@ -26,7 +26,7 @@ const getCourseById = async (id) => {
 
 const updateCourse = async (id, data) => {
   try {
-    return await Course.findByIdAndUpdate(id, data, { new: true });
+    return await Course.findByIdAndUpdate(id, data, { returnDocument: after });
   } catch (error) {
     throw new Error(`Error in updateCourse: ${error.message}`);
   }
